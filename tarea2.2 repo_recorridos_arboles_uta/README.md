@@ -100,6 +100,8 @@ Como parte de los entregables, las capturas de ejecución adjuntas en el proyect
 3. La versión final de los códigos demostrando las funciones adicionales contando los 12 nodos totales y las 6 hojas.
 ![Conteo final de nodos y hojas](Evidencia3.png)
 
+---
+
 ### Respuestas a Preguntas de Reflexión
 1. **¿Qué recorrido sirve para ordenar valores en un BST?**
    El recorrido **Inorden** (Izquierda → Raíz → Derecha). Dado que en un Árbol Binario de Búsqueda los menores están a la izquierda y mayores a la derecha, Inorden procesa siempre los valores de manera estrictamente ascendente.

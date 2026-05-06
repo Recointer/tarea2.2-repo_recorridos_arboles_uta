@@ -9,12 +9,12 @@
 
 ---
 
-## 🎯 Objetivo general
+## Objetivo general
 Implementar y analizar los principales recorridos de árboles binarios utilizando C++ y Java, aplicando estructuras de datos dinámicas, recursividad y colas. Adicionalmente, se completaron los ejercicios prácticos sugeridos que incluyen la adición de nodos, el cálculo del total de nodos, cálculo de hojas y la representación de módulos de un sistema web mediante árboles binarios.
 
 ---
 
-## 🧠 ¿Cómo funciona el programa y el Caso Real?
+## ¿Cómo funciona el programa y el Caso Real?
 El programa principal (`main.cpp` / `Main.java`) define la estructura de un Árbol Binario de Búsqueda (BST) donde los números menores se insertan a la izquierda y los mayores a la derecha. Inicialmente partimos con 7 nodos y se agregaron 5 más para ver el impacto en los recorridos. Además de imprimir los nodos bajo 4 formas distintas (Preorden, Inorden, Postorden y BFS), se añadieron funciones para contabilizar estadísticamente el tamaño del árbol (total de nodos) y cuántos nodos son "hojas" (que no tienen descendencia).
 
 ### El Caso Real Aplicado (`caso_aplicado.cpp` / `CasoAplicado.java`)
@@ -22,7 +22,7 @@ Para acercar este concepto a la ingeniería de software, convertimos los número
 
 ---
 
-## 📁 Organización de las carpetas
+## Organización de las carpetas
 | Carpeta / Archivo | Descripción |
 |---|---|
 | `docs/` | Guía práctica de la clase (`guia_practica.md`). |
@@ -34,7 +34,7 @@ Para acercar este concepto a la ingeniería de software, convertimos los número
 
 ---
 
-## 🚦 Reglas de recorrido
+## Reglas de recorrido
 | Recorrido | Algoritmo | Utilidad principal |
 |---|---|---|
 | **Inorden** | Izquierda → Raíz → Derecha | Imprime los elementos de menor a mayor en un BST. |
@@ -44,7 +44,7 @@ Para acercar este concepto a la ingeniería de software, convertimos los número
 
 ---
 
-## 🚀 Instrucciones de Ejecución
+## Instrucciones de Ejecución
 
 ### Ejecución en C++
 Abre tu terminal, PowerShell o consola de comandos y navega hasta la carpeta `src/cpp/`.
@@ -74,17 +74,17 @@ Abre tu terminal y navega hasta la carpeta `src/java/`.
 
 ---
 
-## ✅ Actividades Sugeridas (Completadas)
-- [x] **1. Clonar el repositorio:** Se realizó el clonado local y se configuró el entorno para programar en C++ y Java.
-- [x] **2. Ejecutar el código base:** Se verificó que los programas base compilaban correctamente antes de modificarlos para asegurar su integridad.
-- [x] **3. Agregar mínimo 5 nodos nuevos:** Se agregaron los nodos `1, 3, 6, 18, 25` a la estructura del árbol binario original (`main.cpp` y `Main.java`) manteniendo las reglas y el formato de un árbol binario de búsqueda.
-- [x] **4. Mostrar los cuatro recorridos:** Los archivos imprimen exitosamente los recorridos de Preorden, Inorden, Postorden y BFS en la terminal utilizando funciones recursivas y estructuras de datos como colas.
-- [x] **5. Modificar el caso de aplicación al proyecto final:** Se crearon dos nuevos archivos exclusivos (`caso_aplicado.cpp` y `CasoAplicado.java`) los cuales emplean Strings para representar y recorrer un árbol de módulos de un sistema web real.
-- [x] **6. Subir evidencias al repositorio GitHub del grupo:** Se elaboró el documento `Ejercicios_resueltos.md`, se modificó íntegramente este README con todas las resoluciones y respuestas a reflexiones. Las capturas adjuntas confirman el funcionamiento del software.
+##  Actividades Sugeridas (Completadas)
+-  **1. Clonar el repositorio:** Se realizó el clonado local y se configuró el entorno para programar en C++ y Java.
+-  **2. Ejecutar el código base:** Se verificó que los programas base compilaban correctamente antes de modificarlos para asegurar su integridad.
+-  **3. Agregar mínimo 5 nodos nuevos:** Se agregaron los nodos `1, 3, 6, 18, 25` a la estructura del árbol binario original (`main.cpp` y `Main.java`) manteniendo las reglas y el formato de un árbol binario de búsqueda.
+-  **4. Mostrar los cuatro recorridos:** Los archivos imprimen exitosamente los recorridos de Preorden, Inorden, Postorden y BFS en la terminal utilizando funciones recursivas y estructuras de datos como colas.
+-  **5. Modificar el caso de aplicación al proyecto final:** Se crearon dos nuevos archivos exclusivos (`caso_aplicado.cpp` y `CasoAplicado.java`) los cuales emplean Strings para representar y recorrer un árbol de módulos de un sistema web real.
+-  **6. Subir evidencias al repositorio GitHub del grupo:** Se elaboró el documento `Ejercicios_resueltos.md`, se modificó íntegramente este README con todas las resoluciones y respuestas a reflexiones. Las capturas adjuntas confirman el funcionamiento del software.
 
 ---
 
-## 📊 Resolución de la Guía Práctica (`guia_practica.md`)
+##  Resolución de la Guía Práctica (`guia_practica.md`)
 
 ### Comparación de salidas (Java vs C++)
 Al realizar las pruebas en la terminal, las salidas obtenidas tanto del árbol en **C++** como del de **Java** son **exactamente idénticas**. Esto ratifica que la lógica algorítmica de los recorridos de árboles y su naturaleza recursiva es un concepto universal de ingeniería, cambiando únicamente la sintaxis del lenguaje. En C++ usamos punteros `Nodo*` mientras que en Java usamos referencias a objetos de la clase `Nodo`, y para la estructura BFS usamos `#include <queue>` en C++ y `java.util.LinkedList` con `java.util.Queue` en Java.
@@ -95,7 +95,7 @@ Como parte de los entregables, las capturas de ejecución adjuntas en el proyect
 2. La ejecución exitosa de los Casos Aplicados de los módulos de la web (tanto para Java como C++).
 3. La versión final de los códigos demostrando las funciones adicionales contando los 12 nodos totales y las 6 hojas.
 
-### 💡 Respuestas a Preguntas de Reflexión
+###  Respuestas a Preguntas de Reflexión
 1. **¿Qué recorrido sirve para ordenar valores en un BST?**
    El recorrido **Inorden** (Izquierda → Raíz → Derecha). Dado que en un Árbol Binario de Búsqueda los menores están a la izquierda y mayores a la derecha, Inorden procesa siempre los valores de manera estrictamente ascendente.
 2. **¿Qué diferencia existe entre DFS y BFS?**
